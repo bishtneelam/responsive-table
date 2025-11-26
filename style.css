@@ -1,0 +1,101 @@
+/* Tables are Desktop thing they work on Desktp not on Mobile */
+/* so first Desktop version would be done */
+html {color-scheme: dark}
+body {
+    font-size: 1.125rem;
+    line-height: 1.5;
+    font-family: system-ui;
+    color: #eee;
+}
+.wrapper{
+    margin-inline: auto;
+    width: min(900px, 100% - 3rem);
+}
+
+/* table,
+caption {
+    background-color: #fff;
+    color: #000;
+} */
+
+table {
+    border-collapse: collapse;
+    background-color: #323232;
+    padding: 1rem;
+    width: 100%;
+}
+
+th,
+td,
+caption {
+    /* background-color: #fff; */
+    padding: 1rem;
+}
+
+th,
+caption {
+    text-align: left;
+}
+
+caption {
+    background-color: hsl(0 0% 0%);
+    text-transform: uppercase;
+    line-height: 1.5;
+    font-weight: 700;
+}
+
+th {
+    background-color: hsl(0 0% 0% / 0.5);
+}
+tr:nth-of-type(2n) {
+     background-color: hsl(0 0% 0% / 0.2);
+}
+
+.table-container {
+    max-width: 100%;
+    overflow-x: scroll;
+}
+
+@media (max-width: 660px) {
+    td {
+        display: grid;
+        grid-template-columns: 15ch auto;
+        gap: 0..5rem;
+        padding: 0.75rem 1rem
+
+    }
+    th {
+        display: none;
+    }
+    td:first-child{
+        padding-top: 2rem;
+    }
+    td:last-child{
+        padding-bottom: 2rem
+    }
+    td::before {
+        content: attr(data-cell) ": ";
+        font-weight: 700;
+        text-transform: capitalize;
+    }
+    /* td:nth-of-type(1)::before {
+        content: "name";
+    }
+    td:nth-of-type(2) ::before {
+        content: "Poles";
+    }
+    td:nth-of-type(3)::brfore{
+        content: "Podiums";
+    }
+    td:nth-of-type::before {
+        content:"Wins";
+    }
+    td:nth-of-type::before {
+        content:"Career points";
+    }
+    td:nth-of-type::before{
+        content:"Championships"
+    } */
+
+}
+
